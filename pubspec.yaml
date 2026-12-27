@@ -1,60 +1,40 @@
 
-# Weather Forecast App 🌤️
+name: weather_app
+description: A Flutter Weather Forecast App.
+publish_to: 'none'
 
-A Flutter-based Weather Forecast App that displays live weather information using the free Open-Meteo API.
+version: 1.0.0+1
 
-## Features
+environment:
+  sdk: '>=3.0.0 <4.0.0'
 
-- Search weather by city name.
-- Display current temperature in Celsius.
-- Show weather conditions.
-- Display wind speed in km/h.
-- 5-day weather forecast.
-- Loading indicator while fetching data.
-- Error screen with Retry button.
-- Offline support with previously saved weather data.
-- No API key required.
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: any
+  shared_preferences: any
 
-## Technologies Used
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
 
-- Flutter
-- Dart
-- Open-Meteo Weather API
-- Open-Meteo Geocoding API
-- HTTP package
-- Shared Preferences
+flutter:
+  uses-material-design: true
 
-## Screenshots
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/weather_icon.png"
 
-### 1. Weather Success Screen
-![Success](screenshots/success.png)
-
-### 2. Offline Saved Weather
-![Offline Saved](screenshots/offline_saved.png)
-
-### 3. Error Screen
-![Error](screenshots/error.png)
-
-## How to Run
-
-1. Clone this repository.
-2. Open the project folder.
-3. Run:
-
-```bash
-flutter pub get
-```
-
-4. Start the app:
-
-```bash
-flutter run -d chrome
-```
-
-## API Used
-
-https://open-meteo.com/
-
-## Developer
-
-Kavery
+flutter_native_splash:
+  color: "#2196F3"
+  image: assets/icon/weather_icon.png
+  android: true
+  ios: false
+  android_12:
+    color: "#2196F3"
+    image: assets/icon/weather_icon.png
