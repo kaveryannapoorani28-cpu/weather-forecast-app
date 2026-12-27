@@ -1,0 +1,60 @@
+
+# Weather Forecast App 🌤️
+
+A Flutter-based Weather Forecast App that displays live weather information using the free Open-Meteo API.
+
+## Features
+
+- Search weather by city name.
+- Display current temperature in Celsius.
+- Show weather conditions.
+- Display wind speed in km/h.
+- 5-day weather forecast.
+- Loading indicator while fetching data.
+- Error screen with Retry button.
+- Offline support with previously saved weather data.
+- No API key required.
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Open-Meteo Weather API
+- Open-Meteo Geocoding API
+- HTTP package
+- Shared Preferences
+
+## Screenshots
+
+### 1. Weather Success Screen
+![Success](screenshots/success.png)
+
+### 2. Offline Saved Weather
+![Offline Saved](screenshots/offline_saved.png)
+
+### 3. Error Screen
+![Error](screenshots/error.png)
+
+## How to Run
+
+1. Clone this repository.
+2. Open the project folder.
+3. Run:
+
+```bash
+flutter pub get
+```
+
+4. Start the app:
+
+```bash
+flutter run -d chrome
+```
+
+## API Used
+
+https://open-meteo.com/
+
+## Developer
+
+Kavery
